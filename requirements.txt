@@ -1,0 +1,10 @@
+google-adk
+google-genai
+pydantic
+pandas
+openpyxl
+python-dotenv
+google-cloud-storage
+pypdf
+pdfplumber
+reportlab
